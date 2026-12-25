@@ -56,9 +56,10 @@ button{position:absolute;left:50%;transform:translateX(-50%);bottom:18px;z-index
   <button id="gift">Open gift</button>
 </div>
 
+<audio id="music" src="song.mp3" loop></audio>
 <script>
 const scene = document.getElementById("scene");
-document.getElementById("env").onclick = () => scene.classList.add("open");
+document.getElementById("env").onclick = () => { scene.classList.add("open"); document.getElementById("music").play(); };
 document.getElementById("gift").onclick = () => scene.classList.add("gifted");
 </script>
 </body>
